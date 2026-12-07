@@ -12,12 +12,6 @@
 
 set -e
 
-if which jq >/dev/null; then
-    echo "jq is installed"
-else
-    echo "error: jq not installed.(brew install jq)"
-fi
-
 NC='\033[0m'
 RED='\033[0;31m'
 GREEN='\033[0;32m'
@@ -25,12 +19,12 @@ BLUE='\033[0;34m'
 
 echo "Target version - ${BLUE}$1${NC}"
 echo "------------------AEPNotificationContent-------------------"
-PODSPEC_VERSION_IN_AEPNotificationContent=$(pod ipc spec AEPNotificationContent.podspec | jq '.version' | tr -d '"')
-echo "Local podspec version - ${BLUE}${PODSPEC_VERSION_IN_AEPNotificationContent}${NC}"
+PROJECT_VERSION_IN_AEPNotificationContent=$(grep -m1 -E "MARKETING_VERSION = " AEPNotificationContent.xcodeproj/project.pbxproj | sed -E 's/.*= ([0-9.]+);/\1/')
+echo "Framework project version - ${BLUE}${PROJECT_VERSION_IN_AEPNotificationContent}${NC}"
 SOURCE_CODE_VERSION_IN_AEPNotificationContent=$(cat ./AEPNotificationContent/Sources/Constants.swift | egrep '\s*EXTENSION_VERSION\s*=\s*\"(.*)\"' | ruby -e "puts gets.scan(/\"(.*)\"/)[0] " | tr -d '"')
 echo "Source code version - ${BLUE}${SOURCE_CODE_VERSION_IN_AEPNotificationContent}${NC}"
 
-if [[ "$1" == "$PODSPEC_VERSION_IN_AEPNotificationContent" ]] && [[ "$1" == "$SOURCE_CODE_VERSION_IN_AEPNotificationContent" ]]; then
+if [[ "$1" == "$PROJECT_VERSION_IN_AEPNotificationContent" ]] && [[ "$1" == "$SOURCE_CODE_VERSION_IN_AEPNotificationContent" ]]; then
     echo "${GREEN}Pass!${NC}"
 else
     echo "${RED}[Error]${NC} Version do not match!"

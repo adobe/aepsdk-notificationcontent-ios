@@ -42,18 +42,11 @@ then
    help
 fi
 
-PODSPEC_FILE=$ROOT_DIR"/AEP"$NAME.podspec
-SPM_FILE=$ROOT_DIR/Package.swift
-
 # Begin script in case all parameters are correct
 echo ""
 echo "$LINE"
 echo "Changing version of AEP$NAME to $NEW_VERSION"
 echo "$LINE"
-
-# Replace extension version in podspec
-echo "Changing value of 's.version' to '$NEW_VERSION' in '$PODSPEC_FILE'"
-sed -i '' -E "/^ *s.version/{s/$VERSION_REGEX/$NEW_VERSION/;}" $PODSPEC_FILE
 
 # Replace version in Constants file
 CONSTANTS_FILE=$ROOT_DIR"/AEP$NAME/Sources/Constants.swift"
