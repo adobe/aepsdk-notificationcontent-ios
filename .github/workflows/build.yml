@@ -24,12 +24,11 @@ jobs:
         with:
           xcode-version: '27.0'
   
-      - name: Install swiftformat
-        run: brew install swiftformat
+      - name: Install SwiftLint and SwiftFormat
+        run: |
+          brew list swiftlint || brew install swiftlint
+          brew list swiftformat || brew install swiftformat
 
-      - name: pod install
-        run: make pod-install
-         
       - name: Linting
         run: make lint
 
@@ -39,6 +38,9 @@ jobs:
           xcrun simctl boot "$UDID"
           xcrun simctl bootstatus "$UDID"
   
+      - name: Test setup guard
+        run: make check-test-setup
+
       - name: Run tests
         run: make test
   

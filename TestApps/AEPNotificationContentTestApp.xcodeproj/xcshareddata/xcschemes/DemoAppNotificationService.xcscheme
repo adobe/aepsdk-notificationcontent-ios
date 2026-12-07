@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1530"
+   LastUpgradeVersion = "2700"
+   wasCreatedForAppExtension = "YES"
    version = "2.0">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B632B35E2B63230000D04C48"
-               BuildableName = "DemoAppNotificationContent.appex"
-               BlueprintName = "DemoAppNotificationContent"
-               ReferencedContainer = "container:AEPNotificationContent.xcodeproj">
+               BlueprintIdentifier = "0F7F91D609BE559B38660EEE"
+               BuildableName = "DemoAppNotificationService.appex"
+               BlueprintName = "DemoAppNotificationService"
+               ReferencedContainer = "container:AEPNotificationContentTestApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -28,10 +29,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B6ADF48C2B63169B007D8DDB"
+               BlueprintIdentifier = "D0BDD65152842AFF07509F8B"
                BuildableName = "DemoApp.app"
                BlueprintName = "DemoApp"
-               ReferencedContainer = "container:AEPNotificationContent.xcodeproj">
+               ReferencedContainer = "container:AEPNotificationContentTestApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -48,10 +49,10 @@
             parallelizable = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B6ADA6DD2BD814A600A794B9"
+               BlueprintIdentifier = "B0E40E6127ACE47342E432DF"
                BuildableName = "UITestRunner.xctest"
                BlueprintName = "UITestRunner"
-               ReferencedContainer = "container:AEPNotificationContent.xcodeproj">
+               ReferencedContainer = "container:AEPNotificationContentTestApp.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -68,16 +69,20 @@
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES"
       launchAutomaticallySubstyle = "2">
-      <BuildableProductRunnable
-         runnableDebuggingMode = "0">
+      <RemoteRunnable
+         runnableDebuggingMode = "1"
+         BundleIdentifier = "com.adobe.aep.DemoApp"
+         RemotePath = "/Users/pprakash/Library/Developer/CoreSimulator/Devices/95BB0C8B-92AA-4597-ACAD-280A848C7013/data/Containers/Bundle/Application/93AC1AA1-FF9D-4939-8E32-F4CD861DF76B/DemoApp.app">
+      </RemoteRunnable>
+      <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B6ADF48C2B63169B007D8DDB"
+            BlueprintIdentifier = "D0BDD65152842AFF07509F8B"
             BuildableName = "DemoApp.app"
             BlueprintName = "DemoApp"
-            ReferencedContainer = "container:AEPNotificationContent.xcodeproj">
+            ReferencedContainer = "container:AEPNotificationContentTestApp.xcodeproj">
          </BuildableReference>
-      </BuildableProductRunnable>
+      </MacroExpansion>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -91,10 +96,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B6ADF48C2B63169B007D8DDB"
+            BlueprintIdentifier = "D0BDD65152842AFF07509F8B"
             BuildableName = "DemoApp.app"
             BlueprintName = "DemoApp"
-            ReferencedContainer = "container:AEPNotificationContent.xcodeproj">
+            ReferencedContainer = "container:AEPNotificationContentTestApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

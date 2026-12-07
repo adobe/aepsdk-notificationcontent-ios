@@ -14,8 +14,8 @@
   "testTargets" : [
     {
       "target" : {
-        "containerPath" : "container:AEPNotificationContent.xcodeproj",
-        "identifier" : "B61B5ABB2B7FEE2B0049679F",
+        "containerPath" : "container:AEPNotificationContentSPMTests.xcodeproj",
+        "identifier" : "A1C0DE000000000000000006",
         "name" : "UnitTests"
       }
     }
