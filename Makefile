@@ -62,10 +62,6 @@ build-sample-apps:
 	xcodebuild build -project "$(APP_PROJECT)" -scheme $(APP_NAME) -destination 'generic/platform=iOS Simulator'
 	xcodebuild build-for-testing -project "$(APP_PROJECT)" -scheme $(APP_NAME) -destination 'generic/platform=iOS Simulator'
 
-# Kept as no-ops until the aepsdk-commons shared workflows stop calling them (see README).
-ci-pod-install:
-	@echo "ci-pod-install: no-op, $(PROJECT_NAME) no longer uses CocoaPods"
-
 archive: _archive
 
 ci-archive: _archive
@@ -119,6 +115,7 @@ test-swift6-consumer:
 build-min-toolchain:
 	swift build --scratch-path build/min-toolchain-ios --sdk "$$(xcrun --sdk iphonesimulator --show-sdk-path)" --triple arm64-apple-ios15.0-simulator
 
+# Kept as a no-op until the aepsdk-commons release workflow stops calling it (see README).
 test-podspec:
 	@echo "test-podspec: no-op, $(PROJECT_NAME) no longer ships a podspec"
 

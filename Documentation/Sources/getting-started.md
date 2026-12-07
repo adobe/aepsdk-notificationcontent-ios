@@ -4,24 +4,6 @@
 
 Make sure you have completed the steps in the [prerequisites](./../README.md#prerequisites).
 
-### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-
-```ruby
-# Podfile
-use_frameworks!
-
-# for app development, include all the following pods
-target 'YOUR_NOTIFICATION_CONTENT_EXTENSION_NAME' do
-      pod 'AEPNotificationContent'
-end
-```
-
-Replace `YOUR_NOTIFICATION_CONTENT_EXTENSION_NAME` and then, in the `Podfile` directory, run:
-
-```ruby
-$ pod install
-```
-
 ### [Swift Package Manager](https://github.com/apple/swift-package-manager)
 
 To add the AEPNotificationContent Package to your application, from the Xcode menu select:
@@ -49,6 +31,10 @@ targets: [
     )
 ]
 ```
+
+Add the `AEPNotificationContent` product to your Notification Content extension target.
+
+> **Note**: keep `UserNotifications.framework` and `UserNotificationsUI.framework` linked to the Notification Content extension target (the Xcode `Notification Content Extension` template links both). Without `UserNotificationsUI`, the extension fails to launch.
 
 ### Binaries
 
