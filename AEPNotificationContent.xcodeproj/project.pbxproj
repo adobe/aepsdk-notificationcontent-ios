@@ -69,7 +69,6 @@
 		B6ADF4872B62F34A007D8DDB /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B6ADF4852B62F34A007D8DDB /* UserNotifications.framework */; };
 		B6ADF4882B62F34A007D8DDB /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B6ADF4862B62F34A007D8DDB /* UserNotificationsUI.framework */; };
 		B6F0B7AC2BC869AE0027828A /* TimerTemplateController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6F0B7AB2BC869AE0027828A /* TimerTemplateController.swift */; };
-		D1AF3549E9FABE234DE3040F /* Pods_DemoApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF013C8606FDB41E7336EBD9 /* Pods_DemoApp.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -137,8 +136,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		06926D379CA5D46B4E814218 /* Pods-DemoApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DemoApp.debug.xcconfig"; path = "Target Support Files/Pods-DemoApp/Pods-DemoApp.debug.xcconfig"; sourceTree = "<group>"; };
-		17CE7A3FB2D9B539E13F0114 /* Pods-DemoApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DemoApp.release.xcconfig"; path = "Target Support Files/Pods-DemoApp/Pods-DemoApp.release.xcconfig"; sourceTree = "<group>"; };
 		244F56262BBE0FE00087401B /* BasicTemplateController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicTemplateController.swift; sourceTree = "<group>"; };
 		244F56272BBE0FE00087401B /* FallbackTemplateController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FallbackTemplateController.swift; sourceTree = "<group>"; };
 		244F562A2BBE0FE00087401B /* CarouselMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarouselMode.swift; sourceTree = "<group>"; };
@@ -192,7 +189,6 @@
 		B6ADF48D2B63169B007D8DDB /* DemoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DemoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B6E9FFBD2B5AE672003E9D10 /* AEPNotificationContent.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AEPNotificationContent.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		B6F0B7AB2BC869AE0027828A /* TimerTemplateController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerTemplateController.swift; sourceTree = "<group>"; };
-		BF013C8606FDB41E7336EBD9 /* Pods_DemoApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DemoApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -232,7 +228,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D1AF3549E9FABE234DE3040F /* Pods_DemoApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -338,15 +333,6 @@
 			path = AEPNotificationContent;
 			sourceTree = "<group>";
 		};
-		81B20672BDDD6179B868484E /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				06926D379CA5D46B4E814218 /* Pods-DemoApp.debug.xcconfig */,
-				17CE7A3FB2D9B539E13F0114 /* Pods-DemoApp.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		B632B34C2B63182000D04C48 /* DemoApp */ = {
 			isa = PBXGroup;
 			children = (
@@ -417,7 +403,6 @@
 				B69F9F392B717CC900AC4B91 /* UIKit.framework */,
 				B6ADF4852B62F34A007D8DDB /* UserNotifications.framework */,
 				B6ADF4862B62F34A007D8DDB /* UserNotificationsUI.framework */,
-				BF013C8606FDB41E7336EBD9 /* Pods_DemoApp.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -432,7 +417,6 @@
 				B6ADA6DF2BD814A600A794B9 /* UITestRunner */,
 				B6E9FFBE2B5AE672003E9D10 /* Products */,
 				B6ADF4842B62F34A007D8DDB /* Frameworks */,
-				81B20672BDDD6179B868484E /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -538,12 +522,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = B6ADF49A2B63169C007D8DDB /* Build configuration list for PBXNativeTarget "DemoApp" */;
 			buildPhases = (
-				5A4DF99311ED2CA3BB1B14E8 /* [CP] Check Pods Manifest.lock */,
 				B6ADF4892B63169B007D8DDB /* Sources */,
 				B6ADF48A2B63169B007D8DDB /* Frameworks */,
 				B6ADF48B2B63169B007D8DDB /* Resources */,
 				B632B36F2B63230100D04C48 /* Embed Foundation Extensions */,
-				8E50594B585EFB63A4C36E4D /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -683,48 +665,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		5A4DF99311ED2CA3BB1B14E8 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-DemoApp-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		8E50594B585EFB63A4C36E4D /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-DemoApp/Pods-DemoApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-DemoApp/Pods-DemoApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-DemoApp/Pods-DemoApp-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		B61B5AB82B7FEE2B0049679F /* Sources */ = {
@@ -1046,7 +986,6 @@
 		};
 		B6ADF4982B63169C007D8DDB /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 06926D379CA5D46B4E814218 /* Pods-DemoApp.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -1078,7 +1017,6 @@
 		};
 		B6ADF4992B63169C007D8DDB /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 17CE7A3FB2D9B539E13F0114 /* Pods-DemoApp.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
