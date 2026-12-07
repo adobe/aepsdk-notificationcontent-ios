@@ -253,8 +253,8 @@
 				KnownAssetTags = (
 					New,
 				);
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1530;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					B61B5ABB2B7FEE2B0049679F = {
 						CreatedOnToolsVersion = 15.0.1;
